@@ -11,3 +11,4 @@
 | Key Resources | |
 | Key Partners | |
 | Cost Structure | |
+!! Giải thích vì sao chọn MVP
