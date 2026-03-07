@@ -11,6 +11,6 @@ The goal of the system is to improve financial awareness and support better mone
 
 ## Navigation
 - [Business Model Canvas](https://github.com/MobileDev-ExpenseTracker/PocketFlow-App-Docs/wiki/Business%E2%80%90Canvas)
-- [Market Research](Market-Research)
-- [MVP Features](MVP-Features)
-- [User Flows](User-Flows)
+- [Market Research](https://github.com/MobileDev-ExpenseTracker/PocketFlow-App-Docs/wiki/Market%E2%80%90Research)
+- [MVP Features](https://github.com/MobileDev-ExpenseTracker/PocketFlow-App-Docs/wiki/MVP%E2%80%90Features)
+- [User Flows](https://github.com/MobileDev-ExpenseTracker/PocketFlow-App-Docs/wiki/User%E2%80%90Flows)
