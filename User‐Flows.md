@@ -5,30 +5,8 @@
 2. Clicks Sign Up
 3. Enters information
 4. Receives confirmation
+<img width="1219" height="6549" alt="Transaction Entry Workflow-2026-03-07-134328" src="https://github.com/user-attachments/assets/48088a00-81c7-4eda-b68f-d1bb90428e1e" />
 
-flowchart TD
-
-A[Open App] --> B[Dashboard]
-
-B --> C[Click Add Transaction]
-
-C --> D{Select Transaction Type}
-
-D -->|Expense| E[Enter Amount]
-
-E --> F[Choose Category]
-
-F --> G[Enter Description]
-
-G --> H[Select Date]
-
-H --> I[Click Save]
-
-I --> J[Save to Database]
-
-J --> K[Update Transaction History]
-
-K --> L[Display New Expense]
 
 
 ## User Flow 2: Main Feature
