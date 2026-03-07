@@ -2,7 +2,7 @@
 
 | | Problem | Solution | Vaule |
 |-------|-------------||-------|-------------|
-| Idea | | | |
+| Idea | hmm | hnyj | ncn |
 | Sell | | | |
 | Business Model | | | |
 
