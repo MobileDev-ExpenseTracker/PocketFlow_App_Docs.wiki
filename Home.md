@@ -1,5 +1,5 @@
 # Project Name
-PocketFlow - ứng dụng hỗ trợ ghi chép thu chi
+Smart Personal Finance Manager
 ## Slogan
 Đơn giản - Tiện lợi - Nhanh chóng
 ## Overview
