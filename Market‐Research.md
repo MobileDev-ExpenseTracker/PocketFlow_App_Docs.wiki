@@ -11,18 +11,22 @@
 
 
 ##Key Insights
+
 From the research we observed:
 #Common features:
+
 Expense tracking
 Budget management
 Financial reports
 Transaction categorization
 #Common issues:
+
 Many apps are too complex for beginners
 Some apps require payment for basic features
 Some apps do not focus on Vietnamese users
 
 ##Market Opportunity
+
 Our application focuses on:
 Simplicity
 Fast transaction recording
