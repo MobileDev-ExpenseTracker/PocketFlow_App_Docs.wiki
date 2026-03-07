@@ -1,7 +1,7 @@
 # Business Model Canvas
 
 | | Problem | Solution | Vaule |
-|-------|-------------|
+|-------|-------------||-------|-------------|
 | Idea | | | |
 | Sell | | | |
 | Business Model | | | |
