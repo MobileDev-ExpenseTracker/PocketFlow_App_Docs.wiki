@@ -3,11 +3,11 @@
 ## Similar Products
 | App Name | Core Features | Strengths | Weaknesses |
 |--------|---------------|-----------|------------|
-| App 1  | ...           | ...       | ...        |
-| App 2  | ...           | ...       | ...        |
-| App 3  | ...           | ...       | ...        |
-| App 4  | ...           | ...       | ...        |
-| App 5  | ...           | ...       | ...        |
+| Money Lover  | Expense tracking, budgeting           | ...       | ...        |
+| Spendee  | Visual financial tracking           | ...       | ...        |
+| Wallet  | ...           | ...       | ...        |
+| Mint  | ...           | ...       | ...        |
+| YNAB  | ...           | ...       | ...        |
 
 ## Insights & Opportunities
 - What existing apps do well
