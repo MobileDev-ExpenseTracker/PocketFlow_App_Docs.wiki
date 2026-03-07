@@ -6,4 +6,4 @@
 
 
 ## User Flow 2 – View Spending Report
-<img width="170" height="654" alt="Transaction Entry Workflow-2026-03-07-134328" src="https://github.com/user-attachments/assets/cf85b9c9-a646-4875-a247-53f1821eed15" />
+<img width="170" height="654" alt="Transaction Entry Workflow-2026-03-07-134611" src="https://github.com/user-attachments/assets/06f6649e-c7bc-4e5a-b9ce-22ced1eeb73c" />
