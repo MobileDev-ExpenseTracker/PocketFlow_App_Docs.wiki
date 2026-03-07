@@ -32,10 +32,10 @@ The selected MVP features focus on the core functionality of tracking personal f
 
 These features allow users to:
 
-Record financial transactions
+- Record financial transactions
 
-View spending history
+- View spending history
 
-Analyze financial behavior
+- Analyze financial behavior
 
 More advanced features will be added in later versions.
