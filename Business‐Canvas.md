@@ -2,13 +2,8 @@
 
 | | Description |
 |-------|-------------|
-| Value Proposition | |
-| Customer Segments | |
-| Channels | |
-| Customer Relationships | |
-| Revenue Streams | |
-| Key Activities | |
-| Key Resources | |
-| Key Partners | |
-| Cost Structure | |
+| Ideal | |
+| Sell | |
+| Business Model | |
+
 !! Giải thích vì sao chọn MVP
