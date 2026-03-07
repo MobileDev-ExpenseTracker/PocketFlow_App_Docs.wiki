@@ -10,22 +10,22 @@
 | YNAB  | Budget management system           | Strong budgeting method       | Subscription required        |
 
 
-## Key Insights
+# Key Insights
 
 From the research we observed:
-# Common features:
+## Common features:
 
 Expense tracking
 Budget management
 Financial reports
 Transaction categorization
-# Common issues:
+## Common issues:
 
 Many apps are too complex for beginners
 Some apps require payment for basic features
 Some apps do not focus on Vietnamese users
 
-## Market Opportunity
+# Market Opportunity
 
 Our application focuses on:
 Simplicity
