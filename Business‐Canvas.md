@@ -1,6 +1,6 @@
 # Business Model Canvas
 
-| Section | Description |
+| | Description |
 |-------|-------------|
 | Value Proposition | |
 | Customer Segments | |
