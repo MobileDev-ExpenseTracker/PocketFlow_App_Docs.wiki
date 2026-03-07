@@ -2,8 +2,8 @@
 
 | | Description |
 |-------|-------------|
-| Ideal | |
-| Sell | |
-| Business Model | |
+| Idea | | | |
+| Sell | | | |
+| Business Model | | | |
 
 !! Giải thích vì sao chọn MVP
