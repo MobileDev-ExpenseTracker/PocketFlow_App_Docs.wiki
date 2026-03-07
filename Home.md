@@ -10,7 +10,7 @@ The application allows users to record daily income and expenses, categorize tra
 The goal of the system is to improve financial awareness and support better money management decisions.
 
 ## Navigation
-- [Business Model Canvas](Business-Canvas)
+- [Business Model Canvas](https://github.com/MobileDev-ExpenseTracker/PocketFlow-App-Docs/wiki/Business%E2%80%90Canvas)
 - [Market Research](Market-Research)
 - [MVP Features](MVP-Features)
 - [User Flows](User-Flows)
