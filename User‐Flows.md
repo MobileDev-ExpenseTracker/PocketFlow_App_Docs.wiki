@@ -5,7 +5,7 @@
 2. Clicks Sign Up
 3. Enters information
 4. Receives confirmation
-<img width="121" height="654" alt="Transaction Entry Workflow-2026-03-07-134328" src="https://github.com/user-attachments/assets/48088a00-81c7-4eda-b68f-d1bb90428e1e" />
+<img width="200" height="654" alt="Transaction Entry Workflow-2026-03-07-134328" src="https://github.com/user-attachments/assets/48088a00-81c7-4eda-b68f-d1bb90428e1e" />
 
 
 
