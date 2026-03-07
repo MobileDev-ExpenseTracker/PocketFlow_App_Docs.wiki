@@ -1,7 +1,6 @@
 # Business Model Canvas
 
-| | Problem | Solution | Vaule |
-|-------|-------------||-------|-------------|
+| | Problem:Young people often struggle to control their cash flow, feel reluctant to manually record expenses, and tend to overspend. | Solution | Vaule |
 | Idea | hmm | hnyj | ncn |
 | Sell | | | |
 | Business Model | | | |
