@@ -6,5 +6,3 @@ Idea | Problem: Young people often struggle to control their cash flow, feel rel
 Sell | Advantage: Integration of OCR technology (receipt scanning) and an AI chatbot that provides personalized financial advice. | Customer: Students and office workers (Gen Z and Millennials) living in urban areas. | Metrics: • User Acquisition (number of new users) • User Retention Rate • Number of transactions recorded in the system
 Business Model | Channels: App Store, Google Play, and financial communities on Facebook and TikTok. | Costs: Server maintenance (Firebase / AWS), bank API integration, and marketing expenses. | Revenue: Premium subscription (advanced features), in-app advertising, and affiliate marketing for financial products.
 
-
-!! Giải thích vì sao chọn MVP
