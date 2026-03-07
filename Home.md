@@ -1,5 +1,5 @@
 # Project Name
-PocketFlow - ứng dụg hỗ trợ ghi chép thu chi
+PocketFlow - ứng dụng hỗ trợ ghi chép thu chi
 ## Slogan
 Đơn giản - Tiện lợi - Nhanh chóng
 ## Overview
