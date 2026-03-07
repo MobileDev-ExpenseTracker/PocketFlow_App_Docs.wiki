@@ -1,6 +1,6 @@
 # Business Model Canvas
 
-| | Description |
+| | Problem | Solution | Vaule |
 |-------|-------------|
 | Idea | | | |
 | Sell | | | |
